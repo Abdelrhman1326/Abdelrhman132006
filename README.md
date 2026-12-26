@@ -66,8 +66,7 @@
 <h2>Find me</h2>
 
 <p>
-  <a href="https://abdelrhman.site"><img src="https://img.shields.io/badge/Website-343941?style=flat-square&logo=googlechrome&logoColor=white" height="30" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/abdelrhman132006/"><img src="https://img.shields.io/badge/LinkedIn-343941?style=flat-square" height="30" alt="LinkedIn" /></a>
+  <a href="https://abdelrhman.site"><img src="https://img.shields.io/badge/Portfolio-343941?style=flat-square&logo=googlechrome&logoColor=white" height="30" alt="Portfolio" /></a>  <a   href="https://www.linkedin.com/in/abdelrhman132006/"><img src="https://img.shields.io/badge/LinkedIn-343941?style=flat-square" height="30" alt="LinkedIn" /></a>
   <a href="https://x.com/Abdelrhman1326"><img src="https://img.shields.io/badge/Twitter-343941?style=flat-square&logo=x&logoColor=white" height="30" alt="Twitter" /></a>
   <a href="mailto:abdelrhman.mo.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-343941?style=flat-square&logo=gmail&logoColor=white" height="30" alt="Gmail" /></a>
 </p>
