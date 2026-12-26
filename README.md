@@ -1,65 +1,63 @@
 <h1>
-  Hello World! I am AbdElrhman.
+  Hello World! I am AbdElrhman.<br />
   A Backend Engineer
 </h1>
 
-###
-
 <h2>About me</h2>
 
-###
-
 <p>
-  I’m a backend developer focused on deep concepts in programming languages, mastering their building blocks rather than just syntax. I like balancing API and architecture design with   learning frameworks, while also digging into low-level details and writing code close to the metal.
-
+  I’m a backend developer focused on deep concepts in programming languages, mastering their building blocks rather than just syntax. I like balancing API and architecture design with learning frameworks, while also digging into low-level details and writing code close to the metal.
+</p>
+<p>
   Away from the keyboard you’ll find me reading, walking, or tinkering with something new.
 </p>
 
-###
+<h2>Languages & Frameworks</h2>
 
-<h2>Language & Frameworks</h2>
-
-###
-
-<div align="center">
+<!-- Languages -->
+<p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo" />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" />
+  <img width="12" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" height="40" alt="C logo" />
+  <img width="12" />
+  <img src="https://raw.githubusercontent.com/isocpp/logos/master/cpp_logo.png" height="40" alt="C++ logo" />
+  <img width="12" />
+  <img src="https://icon.icepanel.io/Technology/svg/Go.svg" height="40" alt="Go logo" />
+</p>
+
+<!-- Frontend -->
+<p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" />
   <img width="12" />
-  <img src="https://tailwindcss.com/_next/static/media/tailwindcss-mark.0~s.iziag2xd..svg" height="35" alt="tailwindcss logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwindcss logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-  <img width="12" />
+</p>
+
+<!-- Backend and data -->
+<p>
   <img src="https://static.djangoproject.com/img/logos/django-logo-negative.png" height="40" alt="django logo" />
   <img width="12" />
   <img src="http://caktusgroup.com/blog/2018/02/26/basics-django-rest-framework/cover-basics-django-rest-framework.png" height="40" alt="django rest-framework logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" />
-  <img width="12" />
   <img src="https://icon.icepanel.io/Technology/svg/Spring.svg" height="40" alt="spring logo" />
   <img width="12" />
-  <img src="https://raw.githubusercontent.com/isocpp/logos/master/cpp_logo.png" height="40" alt="C++ logo" />
-  <img width="12" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" height="40" alt="C logo" />
-  <img width="12" />
-  
-  <img src="https://icon.icepanel.io/Technology/svg/Go.svg" height="40" alt="Go logo" />
-  <img width="12" />
-  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" />
   <img width="12" />
   <img src="https://icon.icepanel.io/Technology/svg/Redis.svg" height="40" alt="redis logo" />
-  <img width="12" />
-  <img src="https://icon.icepanel.io/Technology/png-shadow-512/Linux.png" height="45" alt="linux logo" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
-  <img width="12" />
-</div>
+</p>
 
-###
+<!-- Tools -->
+<p>
+  <img src="https://icon.icepanel.io/Technology/png-shadow-512/Linux.png" height="40" alt="linux logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
+</p>
